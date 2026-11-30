@@ -1,12 +1,12 @@
 print("==============================")
-print("QUIZ-UL JOCURILOR")
+print("QUIZ-UL STIINȚĂ")
 print("==============================")
 intrebari = {
     "nume": "Stiinta",
     "intrebari": [
         {
             "intrebare": "Care este formula chimică a apei?",
-            "raspuns_corect": "H2O"
+            "raspuns_corect": "h2o"
         },
         {
             "intrebare": "Ce planetă este cunoscută ca Planeta Roșie?",
@@ -106,4 +106,3 @@ while True:
     if retry != "da":
         print("Mulțumim că ai jucat quiz-ul de știință!")
         break
-    
