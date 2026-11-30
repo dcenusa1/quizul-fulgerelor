@@ -10,212 +10,100 @@ intrebari = {
         },
         {
             "intrebare": "Ce planetă este cunoscută ca Planeta Roșie?",
-            "raspuns_corect": "Marte"
+            "raspuns_corect": "marte"
         },
         {
             "intrebare": "Care este unitatea de măsură pentru electricitate?",
-            "raspuns_corect": "Ampere"
+            "raspuns_corect": "ampere"
         },
         {
             "intrebare": "Ce gaz respirăm pentru a supraviețui?",
-            "raspuns_corect": "Oxigen"
+            "raspuns_corect": "oxigen"
         },
         {
             "intrebare": "Care este cel mai mare organ al corpului uman?",
-            "raspuns_corect": "Pielea"
+            "raspuns_corect": "pielea"
         },
         {
             "intrebare": "Ce planetă este cea mai apropiată de Soare?",
-            "raspuns_corect": "Mercur"
+            "raspuns_corect": "mercur"
         },
         {
             "intrebare": "Care este simbolul chimic pentru aur?",
-            "raspuns_corect": "Au"
+            "raspuns_corect": "au"
         },
         {
             "intrebare": "Ce organ produce insulina în corpul uman?",
-            "raspuns_corect": "Pancreasul"
+            "raspuns_corect": "pancreasul"
         },
         {
             "intrebare": "Care este cel mai mare mamifer terestru?",
-            "raspuns_corect": "Elefantul"
+            "raspuns_corect": "elefantul"
         },
         {
             "intrebare": "Ce gaz este esențial pentru fotosinteză?",
-            "raspuns_corect": "Dioxid de carbon"
+            "raspuns_corect": "dioxid de carbon"
         },
         {
             "intrebare": "Care este cel mai rapid animal terestru?",
-            "raspuns_corect": "Ghepardul"
+            "raspuns_corect": "ghepardul"
         },
         {
             "intrebare": "Ce planetă are inele vizibile?",
-            "raspuns_corect": "Saturn"
+            "raspuns_corect": "saturn"
         },
         {
             "intrebare": "Care este cel mai mare ocean de pe Pământ?",
-            "raspuns_corect": "Oceanul Pacific"
+            "raspuns_corect": "oceanul pacific"
         },
         {
             "intrebare": "Ce organ este responsabil pentru pomparea sângelui în corp?",
-            "raspuns_corect": "Inima"
+            "raspuns_corect": "inima"
         },
         {
             "intrebare": "Care este cel mai mic os din corpul uman?",
-            "raspuns_corect": "Stapezul"
+            "raspuns_corect": "stapezul"
         },
         {
             "intrebare": "Ce gaz este principalul component al atmosferei Pământului?",
-            "raspuns_corect": "Azot"
+            "raspuns_corect": "azot"
         },
         {
             "intrebare": "Care este cel mai mare mamifer marin?",
-            "raspuns_corect": "Balena albastră"
+            "raspuns_corect": "balena albastră"
         },
         {
             "intrebare": "Ce organ produce bilă în corpul uman?",
-            "raspuns_corect": "Ficatul"
+            "raspuns_corect": "ficatul"
         },
         {
             "intrebare": "Care este cel mai rapid pasăre din lume?",
-            "raspuns_corect": "Șoimul călător"
+            "raspuns_corect": "șoimul călător"
         },
         {
             "intrebare": "Ce planetă este cunoscută pentru culoarea sa albastră?",
-            "raspuns_corect": "Neptun"
+            "raspuns_corect": "neptun"
         }
     ]
 }
 while True:
     print("Ai ales quiz-ul de știință. Răspunde la următoarele întrebări:")
-    r=0
-    print("Care este formula chimică a apei?")
-    if input("Răspuns: ").lower() == "H2O":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este H2O.")
-    print("Ce planetă este cunoscută ca Planeta Roșie?")
-    if input("Răspuns: ").lower() == "marte":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Marte.")
-    print("Care este unitatea de măsură pentru electricitate?")
-    if input("Răspuns: ").lower() == "ampere":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Ampere.")
-    print("Ce gaz respirăm pentru a supraviețui?")
-    if input("Răspuns: ").lower() == "oxigen":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Oxigen.")
-    print("Care este cel mai mare organ al corpului uman?")
-    if input("Răspuns: ").lower() == "pielea":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Pielea.")
-    print("Ce planetă este cea mai apropiată de Soare?")
-    if input("Răspuns: ").lower() == "mercur":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Mercur.")
-    print("Care este simbolul chimic pentru aur?")
-    if input("Răspuns: ").lower() == "au":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Au.")
-    print("Ce organ produce insulina în corpul uman?")
-    if input("Răspuns: ").lower() == "pancreasul":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Pancreasul.")
-    print("Care este cel mai mare mamifer terestru?")
-    if input("Răspuns: ").lower() == "elefantul":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Elefantul.")
-    print("Ce gaz este esențial pentru fotosinteză?")
-    if input("Răspuns: ").lower() == "dioxid de carbon":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Dioxid de carbon.")
-    print("Care este cel mai rapid animal terestru?")
-    if input("Răspuns: ").lower() == "ghepardul":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Ghepardul.")
-    print("Ce planetă are inele vizibile?")
-    if input("Răspuns: ").lower() == "saturn":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Saturn.")
-    print("Care este cel mai mare ocean de pe Pământ?")
-    if input("Răspuns: ").lower() == "oceanul pacific":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Oceanul Pacific.")
-    print("Ce organ este responsabil pentru pomparea sângelui în corp?")
-    if input("Răspuns: ").lower() == "inima":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Inima.")
-    print("Care este cel mai mic os din corpul uman?")
-    if input("Răspuns: ").lower() == "stapezul":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Stapezul.")
-    print("Ce gaz este principalul component al atmosferei Pământului?")
-    if input("Răspuns: ").lower() == "azot":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Azot.")
-    print("Care este cel mai mare mamifer marin?")
-    if input("Răspuns: ").lower() == "balena albastră":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Balena albastră.")
-    print("Ce organ produce bilă în corpul uman?")
-    if input("Răspuns: ").lower() == "ficatul":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Ficatul.")
-    print("Care este cel mai rapid pasăre din lume?")
-    if input("Răspuns: ").lower() == "șoimul călător":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Șoimul călător.")
-    print("Ce planetă este cunoscută pentru culoarea sa albastră?")
-    if input("Răspuns: ").lower() == "neptun":
-        print("Răspuns corect!")
-        r=r+1
-    else:
-        print("Răspuns greșit. Răspunsul corect este Neptun.")
-    if r == 20:
-        print("Felicitări! Ai răspuns corect la toate întrebările!")
-    else:
-        print(f"Ai răspuns corect la {r} întrebări din 20.")
-    print("Ai dorit să încerci din nou?")
-    print("1. Da")
-    print("2. Nu")
-    if input("Alege o opțiune (1 sau 2): ") == "2":
-        print("Mulțumim pentru participare! La revedere!")
+    scor = 0
+    for item in intrebari["intrebari"]:
+        print(item["intrebare"])
+        raspuns = input("Răspuns: ").lower()
+        raspuns_corect = item["raspuns_corect"]
+
+        if raspuns == raspuns_corect:
+            print("Răspuns corect!")
+            scor += 1
+        else:
+            print(f"Răspuns greșit. Răspunsul corect este {item['raspuns_corect']}.")
+    print("Felicitări! Ai terminat quiz-ul de știință.")
+    print(f"Scorul tău final este: {scor}")
+    print("Vrei să încerci din nou? (da/nu)")
+    retry = input().lower()
+    if retry != "da":
+        print("Mulțumim că ai jucat quiz-ul de știință!")
         break
+    
